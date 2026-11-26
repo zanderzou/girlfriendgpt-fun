@@ -1,0 +1,53 @@
+{
+  "domain": "girlfriendgpt.fun",
+  "slug": "girlfriendgpt-library-tags-useful-scene-opening",
+  "order": 9,
+  "reviewedAt": "2026-11-26T10:33:02.573Z",
+  "factsCheckedAt": "2026-11-26T10:33:02.573Z",
+  "contentSha256": "6cb3fb1f5d58c89fbc50b4176d445607714b03b7fa26932391a900d5c413ecd3",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-10T16:19:36.000Z",
+  "readerQuestion": "How do I choose a character when several library cards look equally appealing?",
+  "applicableClaims": [
+    {
+      "name": "GirlfriendGPT official public character library",
+      "url": "https://www.gptgirlfriend.online/",
+      "note": "Read actual public library and Scenario, Fictional and Original Character category controls. Tags are discovery metadata, not evidence of reply quality, rights clearance or tested behavior.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1146view0"
+    },
+    {
+      "name": "GirlfriendGPT terms of use",
+      "url": "https://www.gptgirlfriend.online/legal/terms",
+      "note": "Read June 18 terms and adult eligibility. No public-card tag adopted as a rights guarantee or statement that product rules do not apply.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1146view2"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/girlfriendgpt.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-girlfriendgpt-library-tags-useful-scene-opening.webp",
+    "sha256": "a06ae1102dc1dd096a189d8f107a12c33df757f64fd82c46b3b74c039f1e13ec",
+    "originalPngSha256": "e1614fddd56b5260d977983985f43b2a7ab7d96686302d76d0eded8f642abcad",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "An original adult fictional woman in a sapphire dress considers blank character cards beside a brass room key at a botanical hotel counter.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Use tags to narrow the library, then inspect whether the available introduction gives you a clear situation and a meaningful first response.",
+    "wordCount": 356,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How do I choose a character when several library cards look equally appealing?",
+      "independentValue": "Use tags to narrow the library, then inspect whether the available introduction gives you a clear situation and a meaningful first response.",
+      "image": "An original adult fictional woman in a sapphire dress considers blank character cards beside a brass room key at a botanical hotel counter.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

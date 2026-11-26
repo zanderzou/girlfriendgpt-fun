@@ -376,6 +376,122 @@
       ],
       "observations": [],
       "certificateDigest": "d4624a3aff8891311217619f46149a40d699deb19fe85c7a87f0779f5c94d245"
+    },
+    "girlfriendgpt-library-tags-useful-scene-opening": {
+      "schemaVersion": 1,
+      "domain": "girlfriendgpt.fun",
+      "slug": "girlfriendgpt-library-tags-useful-scene-opening",
+      "order": 9,
+      "releaseAt": "2026-12-10T16:19:36.000Z",
+      "activationAt": "2026-12-10T16:19:36.000Z",
+      "contentSha256": "6cb3fb1f5d58c89fbc50b4176d445607714b03b7fa26932391a900d5c413ecd3",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-26T10:33:02.573Z",
+      "factsCheckedAt": "2026-11-26T10:33:02.573Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "GirlfriendGPT official public character library",
+          "url": "https://www.gptgirlfriend.online/",
+          "note": "Read actual public library and Scenario, Fictional and Original Character category controls. Tags are discovery metadata, not evidence of reply quality, rights clearance or tested behavior.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1146view0",
+          "checkedAt": "2026-11-26T10:33:02.573Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/girlfriendgpt-library-tags-useful-scene-opening.json",
+              "sha256": "4a69dadb91bc432767a54502c0fd8af4ed1d578e6baa3c476691434454bf6f88"
+            }
+          ]
+        },
+        {
+          "name": "GirlfriendGPT terms of use",
+          "url": "https://www.gptgirlfriend.online/legal/terms",
+          "note": "Read June 18 terms and adult eligibility. No public-card tag adopted as a rights guarantee or statement that product rules do not apply.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1146view2",
+          "checkedAt": "2026-11-26T10:33:02.573Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/girlfriendgpt-library-tags-useful-scene-opening.json",
+              "sha256": "4a69dadb91bc432767a54502c0fd8af4ed1d578e6baa3c476691434454bf6f88"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "493e252adbe69800da9698a9465554801f61ab6f60a83af116c5c4f9bdd4a9d4"
+    },
+    "girlfriendgpt-roleplay-one-object-current-location": {
+      "schemaVersion": 1,
+      "domain": "girlfriendgpt.fun",
+      "slug": "girlfriendgpt-roleplay-one-object-current-location",
+      "order": 10,
+      "releaseAt": "2026-12-17T16:19:36.000Z",
+      "activationAt": "2026-12-17T16:19:36.000Z",
+      "contentSha256": "c77f5a7997645aa3fe9059b26c7ce5c422bbe5f91f68b96a4bc545cedf3624e4",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-26T10:33:02.573Z",
+      "factsCheckedAt": "2026-11-26T10:33:02.573Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "GirlfriendGPT official public character library",
+          "url": "https://www.gptgirlfriend.online/",
+          "note": "Read actual public library and Scenario, Fictional and Original Character category controls. Tags are discovery metadata, not evidence of reply quality, rights clearance or tested behavior.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1146view0",
+          "checkedAt": "2026-11-26T10:33:02.573Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/girlfriendgpt-roleplay-one-object-current-location.json",
+              "sha256": "1fb15790f98f8185578cf1050846b398b4a987261e6e259950020a89e29ee5d7"
+            }
+          ]
+        },
+        {
+          "name": "Purdue OWL: pronoun clarity",
+          "url": "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/index.html",
+          "note": "Read clear-reference writing guidance. Object-location example is original fictional dialogue, not a provider-specific memory feature or a performed chat test.",
+          "observedOn": "2026-11-26",
+          "webRecord": "turn1130view0",
+          "checkedAt": "2026-11-26T10:33:02.573Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-two-blogs/girlfriendgpt-roleplay-one-object-current-location.json",
+              "sha256": "1fb15790f98f8185578cf1050846b398b4a987261e6e259950020a89e29ee5d7"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "43c84c5113e14c600befed7b220b59f6c40ec7189beaafd2cca84828061cd6f0"
     }
   }
 }

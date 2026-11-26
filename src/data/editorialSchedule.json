@@ -220,6 +220,56 @@
           "https://www.gptgirlfriend.online/legal/privacy"
         ]
       ]
+    },
+    {
+      "order": 9,
+      "slug": "girlfriendgpt-library-tags-useful-scene-opening",
+      "title": "GirlfriendGPT Library Tags: Choose an Opening You Can Use",
+      "readerQuestion": "How do I choose a character when several library cards look equally appealing?",
+      "releaseAt": "2026-12-10T16:19:36.000Z",
+      "notBefore": "2026-12-10T16:19:36.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "6cb3fb1f5d58c89fbc50b4176d445607714b03b7fa26932391a900d5c413ecd3",
+      "wordCount": 356,
+      "editorialIntent": "Use tags to narrow the library, then inspect whether the available introduction gives you a clear situation and a meaningful first response.",
+      "sources": [
+        [
+          "GirlfriendGPT official public character library",
+          "https://www.gptgirlfriend.online/"
+        ],
+        [
+          "GirlfriendGPT terms of use",
+          "https://www.gptgirlfriend.online/legal/terms"
+        ]
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "girlfriendgpt-roleplay-one-object-current-location",
+      "title": "GirlfriendGPT Scene Continuity: Give One Object a Clear Location",
+      "readerQuestion": "How do I correct a reply that puts an important object in two places at once?",
+      "releaseAt": "2026-12-17T16:19:36.000Z",
+      "notBefore": "2026-12-17T16:19:36.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "c77f5a7997645aa3fe9059b26c7ce5c422bbe5f91f68b96a4bc545cedf3624e4",
+      "wordCount": 369,
+      "editorialIntent": "Name the object, its current location and the last accepted action, then repair the narrow contradiction without inventing a product memory feature.",
+      "sources": [
+        [
+          "GirlfriendGPT official public character library",
+          "https://www.gptgirlfriend.online/"
+        ],
+        [
+          "Purdue OWL: pronoun clarity",
+          "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/index.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

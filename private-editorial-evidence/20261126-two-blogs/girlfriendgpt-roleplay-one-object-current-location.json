@@ -1,0 +1,53 @@
+{
+  "domain": "girlfriendgpt.fun",
+  "slug": "girlfriendgpt-roleplay-one-object-current-location",
+  "order": 10,
+  "reviewedAt": "2026-11-26T10:33:02.573Z",
+  "factsCheckedAt": "2026-11-26T10:33:02.573Z",
+  "contentSha256": "c77f5a7997645aa3fe9059b26c7ce5c422bbe5f91f68b96a4bc545cedf3624e4",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-17T16:19:36.000Z",
+  "readerQuestion": "How do I correct a reply that puts an important object in two places at once?",
+  "applicableClaims": [
+    {
+      "name": "GirlfriendGPT official public character library",
+      "url": "https://www.gptgirlfriend.online/",
+      "note": "Read actual public library and Scenario, Fictional and Original Character category controls. Tags are discovery metadata, not evidence of reply quality, rights clearance or tested behavior.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1146view0"
+    },
+    {
+      "name": "Purdue OWL: pronoun clarity",
+      "url": "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/index.html",
+      "note": "Read clear-reference writing guidance. Object-location example is original fictional dialogue, not a provider-specific memory feature or a performed chat test.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1130view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/girlfriendgpt.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-girlfriendgpt-roleplay-one-object-current-location.webp",
+    "sha256": "e5a2a205590a4f1e4d5f7cc5800645e5456962cad3e4e5abf64c262a78a036a8",
+    "originalPngSha256": "b134c3c8fe4810495ebae192155bc37453436370117034f8bc91d3520947f781",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "An original adult fictional woman sits beside a poolside table with empty hands while a single green key rests in a cream dish on the table.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Name the object, its current location and the last accepted action, then repair the narrow contradiction without inventing a product memory feature.",
+    "wordCount": 369,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How do I correct a reply that puts an important object in two places at once?",
+      "independentValue": "Name the object, its current location and the last accepted action, then repair the narrow contradiction without inventing a product memory feature.",
+      "image": "An original adult fictional woman sits beside a poolside table with empty hands while a single green key rests in a cream dish on the table.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}
