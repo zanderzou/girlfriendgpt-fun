@@ -1,0 +1,53 @@
+{
+  "domain": "girlfriendgpt.fun",
+  "slug": "girlfriendgpt-opening-leave-the-sealed-letter-unopened",
+  "order": 11,
+  "reviewedAt": "2026-11-27T01:09:56.409Z",
+  "factsCheckedAt": "2026-11-27T01:09:56.409Z",
+  "contentSha256": "4e403db239c73abb627986c2414dd8bb2539bda516bcaf19597b2eead444fa9e",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-24T16:19:36.000Z",
+  "readerQuestion": "How can I give the reader a real first choice before a GirlfriendGPT character opens a letter?",
+  "applicableClaims": [
+    {
+      "name": "GirlfriendGPT Terms of Use",
+      "url": "https://www.gptgirlfriend.online/legal/terms",
+      "note": "Read June 18 terms describing creation of and conversation with fictional characters. No guarantees about character behavior, persistent memory, character-card fields or usage quotas.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1214view2;turn1217view2"
+    },
+    {
+      "name": "GirlfriendGPT public character creation entry",
+      "url": "https://www.gptgirlfriend.online/character/create",
+      "note": "Opened the official navigation target from the terms. Only the public entry was examined. Examples are general scenario-writing exercises, with no creation, write or product test.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1224view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/girlfriendgpt.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-girlfriendgpt-opening-leave-the-sealed-letter-unopened.webp",
+    "sha256": "f2c774c82af52d8552e6f63ac3b8941e8a4e777dd6e5ee5339965e3c4b0fe9bc",
+    "originalPngSha256": "c05a234bd9f91e1c4d9b419e32c1d14a724817ac99be766680a96b935a131b28",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "Two fictional adults in a study with a sealed letter still in one person’s hand.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Stop the opening before the action, state the object’s current condition, and invite one specific decision.",
+    "wordCount": 266,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How can I give the reader a real first choice before a GirlfriendGPT character opens a letter?",
+      "independentValue": "Stop the opening before the action, state the object’s current condition, and invite one specific decision.",
+      "image": "Two fictional adults in a study with a sealed letter still in one person’s hand.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

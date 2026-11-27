@@ -2,7 +2,7 @@
 title: "GirlfriendGPT Scene Continuity: Give One Object a Clear Location"
 description: "Name the object, its current location and the last accepted action, then repair the narrow contradiction without inventing a product memory feature."
 publishDate: "2026-12-18"
-updatedDate: "2026-12-18"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Name the object, its current location and the last accepted action, then repair the narrow contradiction without inventing a product memory feature."

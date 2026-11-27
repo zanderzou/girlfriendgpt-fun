@@ -232,7 +232,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "6cb3fb1f5d58c89fbc50b4176d445607714b03b7fa26932391a900d5c413ecd3",
+      "reviewedSha256": "d61d0d89a10da3a4d06d2f803ac67a89ae449e0413b5e51798c0fb071c9bcf52",
       "wordCount": 356,
       "editorialIntent": "Use tags to narrow the library, then inspect whether the available introduction gives you a clear situation and a meaningful first response.",
       "sources": [
@@ -257,7 +257,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "c77f5a7997645aa3fe9059b26c7ce5c422bbe5f91f68b96a4bc545cedf3624e4",
+      "reviewedSha256": "f22421d9e5ec9c377c6351fa5ca33830c4c3f6a67829ad7522d81fbe7d5c0837",
       "wordCount": 369,
       "editorialIntent": "Name the object, its current location and the last accepted action, then repair the narrow contradiction without inventing a product memory feature.",
       "sources": [
@@ -268,6 +268,56 @@
         [
           "Purdue OWL: pronoun clarity",
           "https://owl.purdue.edu/owl/general_writing/grammar/pronouns/index.html"
+        ]
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "girlfriendgpt-opening-leave-the-sealed-letter-unopened",
+      "title": "Write a GirlfriendGPT Opening That Leaves the Letter Sealed",
+      "readerQuestion": "How can I give the reader a real first choice before a GirlfriendGPT character opens a letter?",
+      "releaseAt": "2026-12-24T16:19:36.000Z",
+      "notBefore": "2026-12-24T16:19:36.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "4e403db239c73abb627986c2414dd8bb2539bda516bcaf19597b2eead444fa9e",
+      "wordCount": 266,
+      "editorialIntent": "Stop the opening before the action, state the object’s current condition, and invite one specific decision.",
+      "sources": [
+        [
+          "GirlfriendGPT Terms of Use",
+          "https://www.gptgirlfriend.online/legal/terms"
+        ],
+        [
+          "GirlfriendGPT public character creation entry",
+          "https://www.gptgirlfriend.online/character/create"
+        ]
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "girlfriendgpt-use-two-names-for-one-story-location",
+      "title": "Give One GirlfriendGPT Story Location Two Names",
+      "readerQuestion": "How can a GirlfriendGPT scene use a local nickname and an official place name without inventing two destinations?",
+      "releaseAt": "2026-12-31T16:19:36.000Z",
+      "notBefore": "2026-12-31T16:19:36.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "27ce07ad95138dfd01c8b1a08d9d73d6483c785958119cb6ff6e8930cf0d4608",
+      "wordCount": 232,
+      "editorialIntent": "Write one equivalence in the scene note, attach a physical landmark, and check the next route for an invented second place.",
+      "sources": [
+        [
+          "GirlfriendGPT Terms of Use",
+          "https://www.gptgirlfriend.online/legal/terms"
+        ],
+        [
+          "GirlfriendGPT public character creation entry",
+          "https://www.gptgirlfriend.online/character/create"
         ]
       ]
     }

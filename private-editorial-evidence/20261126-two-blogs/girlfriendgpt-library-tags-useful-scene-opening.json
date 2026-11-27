@@ -4,7 +4,7 @@
   "order": 9,
   "reviewedAt": "2026-11-26T10:33:02.573Z",
   "factsCheckedAt": "2026-11-26T10:33:02.573Z",
-  "contentSha256": "6cb3fb1f5d58c89fbc50b4176d445607714b03b7fa26932391a900d5c413ecd3",
+  "contentSha256": "d61d0d89a10da3a4d06d2f803ac67a89ae449e0413b5e51798c0fb071c9bcf52",
   "reviewStandard": "portfolio-basic-quality-20261027",
   "releaseAt": "2026-12-10T16:19:36.000Z",
   "readerQuestion": "How do I choose a character when several library cards look equally appealing?",
@@ -49,5 +49,12 @@
       "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
       "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
     }
+  },
+  "reviewDateCorrection": {
+    "checkedAt": "2026-11-27T01:10:10.440Z",
+    "originalVerifiedReviewDate": "2026-11-26",
+    "previousContentSha256": "6cb3fb1f5d58c89fbc50b4176d445607714b03b7fa26932391a900d5c413ecd3",
+    "previousCertificateDigest": "493e252adbe69800da9698a9465554801f61ab6f60a83af116c5c4f9bdd4a9d4",
+    "change": "Use the real editorial review date in updatedDate. The published date, activation time, body, artwork, sources and previous review remain the same."
   }
 }

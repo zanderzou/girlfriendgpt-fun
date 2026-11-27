@@ -4,7 +4,7 @@
   "order": 10,
   "reviewedAt": "2026-11-26T10:33:02.573Z",
   "factsCheckedAt": "2026-11-26T10:33:02.573Z",
-  "contentSha256": "c77f5a7997645aa3fe9059b26c7ce5c422bbe5f91f68b96a4bc545cedf3624e4",
+  "contentSha256": "f22421d9e5ec9c377c6351fa5ca33830c4c3f6a67829ad7522d81fbe7d5c0837",
   "reviewStandard": "portfolio-basic-quality-20261027",
   "releaseAt": "2026-12-17T16:19:36.000Z",
   "readerQuestion": "How do I correct a reply that puts an important object in two places at once?",
@@ -49,5 +49,12 @@
       "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
       "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
     }
+  },
+  "reviewDateCorrection": {
+    "checkedAt": "2026-11-27T01:10:10.440Z",
+    "originalVerifiedReviewDate": "2026-11-26",
+    "previousContentSha256": "c77f5a7997645aa3fe9059b26c7ce5c422bbe5f91f68b96a4bc545cedf3624e4",
+    "previousCertificateDigest": "43c84c5113e14c600befed7b220b59f6c40ec7189beaafd2cca84828061cd6f0",
+    "change": "Use the real editorial review date in updatedDate. The published date, activation time, body, artwork, sources and previous review remain the same."
   }
 }

@@ -1,0 +1,53 @@
+{
+  "domain": "girlfriendgpt.fun",
+  "slug": "girlfriendgpt-use-two-names-for-one-story-location",
+  "order": 12,
+  "reviewedAt": "2026-11-27T01:09:56.409Z",
+  "factsCheckedAt": "2026-11-27T01:09:56.409Z",
+  "contentSha256": "27ce07ad95138dfd01c8b1a08d9d73d6483c785958119cb6ff6e8930cf0d4608",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-31T16:19:36.000Z",
+  "readerQuestion": "How can a GirlfriendGPT scene use a local nickname and an official place name without inventing two destinations?",
+  "applicableClaims": [
+    {
+      "name": "GirlfriendGPT Terms of Use",
+      "url": "https://www.gptgirlfriend.online/legal/terms",
+      "note": "Read June 18 terms describing creation of and conversation with fictional characters. No guarantees about character behavior, persistent memory, character-card fields or usage quotas.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1214view2;turn1217view2"
+    },
+    {
+      "name": "GirlfriendGPT public character creation entry",
+      "url": "https://www.gptgirlfriend.online/character/create",
+      "note": "Opened the official navigation target from the terms. Only the public entry was examined. Examples are general scenario-writing exercises, with no creation, write or product test.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1224view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/girlfriendgpt.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-girlfriendgpt-use-two-names-for-one-story-location.webp",
+    "sha256": "b5dc5921d95eb69d9622c5199017756ae7bb63753eb678de3a37f4e87f220b83",
+    "originalPngSha256": "b8bf8fd9efe886c366038bf3c5e9065465a0346fcea9dea7a086920bf873b8cb",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "A fictional adult studies a map where two colored markers point toward the same harbor tower.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Write one equivalence in the scene note, attach a physical landmark, and check the next route for an invented second place.",
+    "wordCount": 232,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How can a GirlfriendGPT scene use a local nickname and an official place name without inventing two destinations?",
+      "independentValue": "Write one equivalence in the scene note, attach a physical landmark, and check the next route for an invented second place.",
+      "image": "A fictional adult studies a map where two colored markers point toward the same harbor tower.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

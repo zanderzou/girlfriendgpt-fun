@@ -384,7 +384,7 @@
       "order": 9,
       "releaseAt": "2026-12-10T16:19:36.000Z",
       "activationAt": "2026-12-10T16:19:36.000Z",
-      "contentSha256": "6cb3fb1f5d58c89fbc50b4176d445607714b03b7fa26932391a900d5c413ecd3",
+      "contentSha256": "d61d0d89a10da3a4d06d2f803ac67a89ae449e0413b5e51798c0fb071c9bcf52",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -412,7 +412,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/girlfriendgpt-library-tags-useful-scene-opening.json",
-              "sha256": "4a69dadb91bc432767a54502c0fd8af4ed1d578e6baa3c476691434454bf6f88"
+              "sha256": "0c5690089015adab522f427c16b6747076976ecb7418b09cb42060ef6e00103b"
             }
           ]
         },
@@ -427,13 +427,13 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/girlfriendgpt-library-tags-useful-scene-opening.json",
-              "sha256": "4a69dadb91bc432767a54502c0fd8af4ed1d578e6baa3c476691434454bf6f88"
+              "sha256": "0c5690089015adab522f427c16b6747076976ecb7418b09cb42060ef6e00103b"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "493e252adbe69800da9698a9465554801f61ab6f60a83af116c5c4f9bdd4a9d4"
+      "certificateDigest": "fea51932b82245c936ade2ee5939c9f1eceb880be245c3be26bef7f1b2d76b82"
     },
     "girlfriendgpt-roleplay-one-object-current-location": {
       "schemaVersion": 1,
@@ -442,7 +442,7 @@
       "order": 10,
       "releaseAt": "2026-12-17T16:19:36.000Z",
       "activationAt": "2026-12-17T16:19:36.000Z",
-      "contentSha256": "c77f5a7997645aa3fe9059b26c7ce5c422bbe5f91f68b96a4bc545cedf3624e4",
+      "contentSha256": "f22421d9e5ec9c377c6351fa5ca33830c4c3f6a67829ad7522d81fbe7d5c0837",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -470,7 +470,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/girlfriendgpt-roleplay-one-object-current-location.json",
-              "sha256": "1fb15790f98f8185578cf1050846b398b4a987261e6e259950020a89e29ee5d7"
+              "sha256": "9f73ad6a7f9691da2e634974c32260f662e7eb5d1deaf61c253c79de476b8188"
             }
           ]
         },
@@ -485,13 +485,147 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/girlfriendgpt-roleplay-one-object-current-location.json",
-              "sha256": "1fb15790f98f8185578cf1050846b398b4a987261e6e259950020a89e29ee5d7"
+              "sha256": "9f73ad6a7f9691da2e634974c32260f662e7eb5d1deaf61c253c79de476b8188"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "43c84c5113e14c600befed7b220b59f6c40ec7189beaafd2cca84828061cd6f0"
+      "certificateDigest": "0791ee3d69fd3aaee9bca4062130f4ed780fef11a713ffb5da61cc8537c3e34b"
+    },
+    "girlfriendgpt-opening-leave-the-sealed-letter-unopened": {
+      "schemaVersion": 1,
+      "domain": "girlfriendgpt.fun",
+      "slug": "girlfriendgpt-opening-leave-the-sealed-letter-unopened",
+      "order": 11,
+      "releaseAt": "2026-12-24T16:19:36.000Z",
+      "activationAt": "2026-12-24T16:19:36.000Z",
+      "contentSha256": "4e403db239c73abb627986c2414dd8bb2539bda516bcaf19597b2eead444fa9e",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:09:56.409Z",
+      "factsCheckedAt": "2026-11-27T01:09:56.409Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "GirlfriendGPT Terms of Use",
+          "url": "https://www.gptgirlfriend.online/legal/terms",
+          "note": "Read June 18 terms describing creation of and conversation with fictional characters. No guarantees about character behavior, persistent memory, character-card fields or usage quotas.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1214view2;turn1217view2",
+          "checkedAt": "2026-11-27T01:09:56.409Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/girlfriendgpt-opening-leave-the-sealed-letter-unopened.json",
+              "sha256": "6208535beeeb7cf618c425e78e25f424ea00d0c58b0b50091fc543d3db1cc8f1"
+            }
+          ]
+        },
+        {
+          "name": "GirlfriendGPT public character creation entry",
+          "url": "https://www.gptgirlfriend.online/character/create",
+          "note": "Opened the official navigation target from the terms. Only the public entry was examined. Examples are general scenario-writing exercises, with no creation, write or product test.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1224view0",
+          "checkedAt": "2026-11-27T01:09:56.409Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/girlfriendgpt-opening-leave-the-sealed-letter-unopened.json",
+              "sha256": "6208535beeeb7cf618c425e78e25f424ea00d0c58b0b50091fc543d3db1cc8f1"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "0a73c5323399f97464a65603d120fd84cbfb52906351fffee8bb5bcd1017a52f"
+    },
+    "girlfriendgpt-use-two-names-for-one-story-location": {
+      "schemaVersion": 1,
+      "domain": "girlfriendgpt.fun",
+      "slug": "girlfriendgpt-use-two-names-for-one-story-location",
+      "order": 12,
+      "releaseAt": "2026-12-31T16:19:36.000Z",
+      "activationAt": "2026-12-31T16:19:36.000Z",
+      "contentSha256": "27ce07ad95138dfd01c8b1a08d9d73d6483c785958119cb6ff6e8930cf0d4608",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:09:56.409Z",
+      "factsCheckedAt": "2026-11-27T01:09:56.409Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "GirlfriendGPT Terms of Use",
+          "url": "https://www.gptgirlfriend.online/legal/terms",
+          "note": "Read June 18 terms describing creation of and conversation with fictional characters. No guarantees about character behavior, persistent memory, character-card fields or usage quotas.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1214view2;turn1217view2",
+          "checkedAt": "2026-11-27T01:09:56.409Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/girlfriendgpt-use-two-names-for-one-story-location.json",
+              "sha256": "1fdec363ef7e08a19f0575eb4e7becb2975bd99c54c025b4f2fc38d2287c1bd1"
+            }
+          ]
+        },
+        {
+          "name": "GirlfriendGPT public character creation entry",
+          "url": "https://www.gptgirlfriend.online/character/create",
+          "note": "Opened the official navigation target from the terms. Only the public entry was examined. Examples are general scenario-writing exercises, with no creation, write or product test.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1224view0",
+          "checkedAt": "2026-11-27T01:09:56.409Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/girlfriendgpt-use-two-names-for-one-story-location.json",
+              "sha256": "1fdec363ef7e08a19f0575eb4e7becb2975bd99c54c025b4f2fc38d2287c1bd1"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "564c1d22e5911dde4a6c618dd18b4f933f49ecd3efdaa7e370711ce15a9e5fd2"
+    }
+  },
+  "activationReceipts": {
+    "girlfriendgpt-compare-reply-on-one-prompt": {
+      "domain": "girlfriendgpt.fun",
+      "slug": "girlfriendgpt-compare-reply-on-one-prompt",
+      "releaseAt": "2026-11-26T16:19:36.000Z",
+      "activationAt": "2026-11-26T16:19:36.000Z",
+      "contentSha256": "588cf78d7c3b8b973087cc70862cc3578db71f4cd7c55f4fc7fce01f929b8bd5",
+      "certificateDigest": "142d8e77c556607c2c23dffd96a72e07a2962f2ad0f0dbb6311118a21b9159c5",
+      "deployedAt": "2026-11-26T10:38:37.639403Z",
+      "productionVerifiedAt": "2026-11-27T00:56:48.611Z",
+      "evidence": [
+        {
+          "path": "private-editorial-evidence/20261127-activations/girlfriendgpt-compare-reply-on-one-prompt.json",
+          "sha256": "73b858a8480e1430af325d23de8b834b6f155fac69d9b5bd5dffb2fae22a1f18"
+        }
+      ]
     }
   }
 }
