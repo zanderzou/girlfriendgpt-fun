@@ -15,7 +15,7 @@ export const calls={
 const ancestors=n=>{const a=[];while(n?.parent){n=n.parent;a.push(n)}return a};
 const cls=n=>n.attributes?.class??'';
 const descendants=n=>{const a=[];walkSync(n,x=>{if(x.type===1)a.push(x)});return a};
-const promo=n=>n.name==='a'&&/^https:\/\/(?:spicy-box\.com\/\?utm_ref=6cc1a8f534d264bd|spicy-box\.com\/\?utm_ref=6cc1a8f534d264bd|spicy-box\.com\/\?utm_ref=6cc1a8f534d264bd)$/.test(n.attributes.href??'');
+const promo=n=>n.name==='a'&&/^https:\/\/(?:lustseed\.com\/|lustseed\.com\/|lustseed\.com\/)$/.test(n.attributes.href??'');
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 async function files(dir){let a=[];for(const e of await readdir(dir,{withFileTypes:true})){if(e.isDirectory())a.push(...await files(path.join(dir,e.name)));else a.push(path.join(dir,e.name))}return a}
 export async function applyLocalizedExperience(out,config){
