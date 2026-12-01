@@ -320,6 +320,31 @@
           "https://www.gptgirlfriend.online/character/create"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "girlfriendgpt-scene-callback-repeat-with-change",
+      "title": "GirlfriendGPT Roleplay: Bring Back an Earlier Line With a Different Meaning",
+      "readerQuestion": "GirlfriendGPT Roleplay: Bring Back an Earlier Line With a Different Meaning",
+      "releaseAt": "2027-01-07T16:19:36.000Z",
+      "notBefore": "2027-01-07T16:19:36.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "8a54ca1d8b7dae30bafb9f145fb273552b83ee4e4fa4e39d962dcb95e42e63fc",
+      "wordCount": 211,
+      "editorialIntent": "Create a callback readers can recognize using one repeated phrase and one changed circumstance.",
+      "sources": [
+        [
+          "gptgirlfriend.online — terms",
+          "https://www.gptgirlfriend.online/legal/terms"
+        ],
+        [
+          "owl.purdue.edu — sentence_clarity.html",
+          "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

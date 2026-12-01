@@ -1,0 +1,54 @@
+{
+  "domain": "girlfriendgpt.fun",
+  "slug": "girlfriendgpt-scene-callback-repeat-with-change",
+  "order": 13,
+  "releaseAt": "2027-01-07T16:19:36.000Z",
+  "reviewedAt": "2026-12-01T09:44:56.528Z",
+  "contentSha256": "8a54ca1d8b7dae30bafb9f145fb273552b83ee4e4fa4e39d962dcb95e42e63fc",
+  "readerTask": "Create a callback readers can recognize using one repeated phrase and one changed circumstance.",
+  "sources": [
+    {
+      "url": "https://www.gptgirlfriend.online/legal/terms",
+      "note": "GirlfriendGPT describes the character-chat product in its terms. No specific control or compliance is claimed.",
+      "checkedAt": "2026-12-01T08:55:10.386Z",
+      "name": "gptgirlfriend.online — terms"
+    },
+    {
+      "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+      "note": "Purdue OWL covers sentence clarity, organizing information, and references. Examples are original.",
+      "checkedAt": "2026-12-01T08:55:10.386Z",
+      "name": "owl.purdue.edu — sentence_clarity.html"
+    }
+  ],
+  "articleReview": {
+    "domain": "girlfriendgpt.fun",
+    "slug": "girlfriendgpt-scene-callback-repeat-with-change",
+    "guideSha256": "bbede2bf29e4b7a9a78ba0ccd65b6421ed07ea46365d5d328bed4344253b489f",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "The last-step callback works both literally and through its earlier context; no memory persistence is promised.",
+    "checkedAt": "2026-12-01T09:08:45.827Z",
+    "sourceUrls": [
+      "https://www.gptgirlfriend.online/legal/terms",
+      "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+    ],
+    "nearbyTopicsReviewed": [
+      "girlfriendgpt-roleplay-one-object-current-location",
+      "girlfriendgpt-ccbill-refund-cancel-different-requests",
+      "girlfriendgpt-vs-candy-ai"
+    ]
+  },
+  "illustration": {
+    "alt": "Two ferry scenes show the gangplank during a repair and again when a traveler boards with a suitcase.",
+    "sha256": "895cf6b1a53c47b4885ab9dd70a109b478f4823558f6e4d19a5d8d174aafa6a5",
+    "path": "public/assets/editorial-girlfriendgpt-scene-callback-repeat-with-change.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-745dee3f-cb5e-4ccd-94ec-ffdb69dc4800.png",
+    "checkedAt": "2026-12-01T09:27:52.207385+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}

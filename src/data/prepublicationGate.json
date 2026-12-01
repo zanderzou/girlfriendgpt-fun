@@ -608,6 +608,58 @@
       ],
       "observations": [],
       "certificateDigest": "564c1d22e5911dde4a6c618dd18b4f933f49ecd3efdaa7e370711ce15a9e5fd2"
+    },
+    "girlfriendgpt-scene-callback-repeat-with-change": {
+      "schemaVersion": 1,
+      "domain": "girlfriendgpt.fun",
+      "slug": "girlfriendgpt-scene-callback-repeat-with-change",
+      "order": 13,
+      "releaseAt": "2027-01-07T16:19:36.000Z",
+      "activationAt": "2027-01-07T16:19:36.000Z",
+      "contentSha256": "8a54ca1d8b7dae30bafb9f145fb273552b83ee4e4fa4e39d962dcb95e42e63fc",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:44:56.528Z",
+      "factsCheckedAt": "2026-12-01T09:44:56.528Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "gptgirlfriend.online — terms",
+          "url": "https://www.gptgirlfriend.online/legal/terms",
+          "checkedAt": "2026-12-01T08:55:10.386Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/girlfriendgpt-scene-callback-repeat-with-change.json",
+              "sha256": "7500c3ce24645dbc0e3d3b77b0e1d7a71159c422ea5b682fe3dc8fe8ebab5b5f"
+            }
+          ]
+        },
+        {
+          "name": "owl.purdue.edu — sentence_clarity.html",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+          "checkedAt": "2026-12-01T08:55:10.386Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/girlfriendgpt-scene-callback-repeat-with-change.json",
+              "sha256": "7500c3ce24645dbc0e3d3b77b0e1d7a71159c422ea5b682fe3dc8fe8ebab5b5f"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "a1209094914947b6abd0973b113b9fd4569dd8f8f81e13fb9b5cdb06d5aed920"
     }
   },
   "activationReceipts": {
