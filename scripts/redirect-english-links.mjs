@@ -2,7 +2,7 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const TARGET = "https://play-peach.com/?ref=peach-lupj";
+const TARGET = "https://lustseed.com/?utm_source=girlfriendgpt.fun";
 const LOCALES = new Set(["ja", "ko", "zh-hant", "es", "pt-br", "ru", "de", "fr", "ar"]);
 
 export default function redirectEnglishLinks() {
