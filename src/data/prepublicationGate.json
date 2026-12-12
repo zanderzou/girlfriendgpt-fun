@@ -660,6 +660,60 @@
       ],
       "observations": [],
       "certificateDigest": "a1209094914947b6abd0973b113b9fd4569dd8f8f81e13fb9b5cdb06d5aed920"
+    },
+    "girlfriendgpt-same-character-two-levels-of-formality": {
+      "schemaVersion": 1,
+      "domain": "girlfriendgpt.fun",
+      "slug": "girlfriendgpt-same-character-two-levels-of-formality",
+      "order": 14,
+      "releaseAt": "2027-01-14T16:19:36.000Z",
+      "activationAt": "2027-01-14T16:19:36.000Z",
+      "contentSha256": "2bf1dc4084e80ac0aeea9c7433601570945ea3977c40ed8c421f9d28d65db199",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:18:29.067Z",
+      "factsCheckedAt": "2026-12-12T03:18:29.067Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Prompt engineering",
+          "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Supports giving concise patterns and examples of desired response style and role.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/girlfriendgpt-same-character-two-levels-of-formality.json",
+              "sha256": "be7b51ee3cfa36d7ebe5e3d8f11847c4807b750606d69404a22318f8fbfe3a8e"
+            }
+          ]
+        },
+        {
+          "name": "Overview of prompting strategies",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Supports writing specific example inputs and outputs that illustrate format and desired style. Scene examples are original and do not establish GirlfriendGPT controls.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/girlfriendgpt-same-character-two-levels-of-formality.json",
+              "sha256": "be7b51ee3cfa36d7ebe5e3d8f11847c4807b750606d69404a22318f8fbfe3a8e"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "457bda06f522b2cc03c4393bca7090800e0c7d915c03dc51a93bb1e8c3fe7f32"
     }
   },
   "activationReceipts": {

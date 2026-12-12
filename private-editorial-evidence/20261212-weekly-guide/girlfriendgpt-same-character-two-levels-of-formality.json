@@ -1,0 +1,39 @@
+{
+  "domain": "girlfriendgpt.fun",
+  "slug": "girlfriendgpt-same-character-two-levels-of-formality",
+  "reviewedAt": "2026-12-12T03:18:29.067Z",
+  "releaseAt": "2027-01-14T16:19:36.000Z",
+  "contentSha256": "2bf1dc4084e80ac0aeea9c7433601570945ea3977c40ed8c421f9d28d65db199",
+  "bodyWords": 1015,
+  "sources": [
+    {
+      "name": "Prompt engineering",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Supports giving concise patterns and examples of desired response style and role."
+    },
+    {
+      "name": "Overview of prompting strategies",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Supports writing specific example inputs and outputs that illustrate format and desired style. Scene examples are original and do not establish GirlfriendGPT controls."
+    }
+  ],
+  "editorialReview": {
+    "intent": 5,
+    "facts": 4,
+    "originality": 5,
+    "image": 4,
+    "readability": 4,
+    "delivery": 4,
+    "notes": "Uses public and familiar versions of the same task to distinguish register from personality. No private chat access or app behavior claim."
+  },
+  "readerTask": "How can I write an AI character who sounds more formal in one scene and relaxed in another without becoming a different person?",
+  "illustration": {
+    "path": "public/assets/editorial-girlfriendgpt-same-character-two-levels-of-formality.webp",
+    "sha256": "db9e76e2a899a631679fe4bd239394d88e958d1caacd2d47703a81a4d210211e",
+    "alt": "Two fictional speaking samples compare a museum guide's public warning and the same guide's familiar request",
+    "originalSha256": "59bef1a5fa71b421b4adbfbe77bfd1732127a34361d63c13e6f293626c1dc455"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

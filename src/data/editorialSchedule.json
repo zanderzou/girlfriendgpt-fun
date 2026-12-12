@@ -345,6 +345,31 @@
           "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "girlfriendgpt-same-character-two-levels-of-formality",
+      "title": "Write One AI Character in Two Levels of Formality",
+      "readerQuestion": "How can I write an AI character who sounds more formal in one scene and relaxed in another without becoming a different person?",
+      "releaseAt": "2027-01-14T16:19:36.000Z",
+      "notBefore": "2027-01-14T16:19:36.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "2bf1dc4084e80ac0aeea9c7433601570945ea3977c40ed8c421f9d28d65db199",
+      "wordCount": 1015,
+      "editorialIntent": "Keep an original character recognizable as they move from a public setting to a private conversation. Give them two sample replies that share one habit.",
+      "sources": [
+        [
+          "Prompt engineering",
+          "https://developers.openai.com/api/docs/guides/prompt-engineering"
+        ],
+        [
+          "Overview of prompting strategies",
+          "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
