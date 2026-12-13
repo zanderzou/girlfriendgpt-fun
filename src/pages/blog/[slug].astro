@@ -19,7 +19,7 @@ const { Content } = await render(post);
 const related = posts.filter(item => item.id !== post.id).slice(0, 2);
 const path = `/blog/${post.id}/`;
 const published = post.data.publishDate.toISOString();
-const modified = post.data.updatedDate.toISOString();
+const modified = (post.data.updatedDate > post.data.publishDate ? post.data.updatedDate : post.data.publishDate).toISOString();
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -52,7 +52,7 @@ const UtilityContent=isUtility?(await renderUtilityPost(utilityPost)).Content:nu
       <a class="back-link" href="/blog/">← All Girlfriend GPT comparisons</a>
       <div class="post-meta"><span>{post.data.category}</span><time datetime={toIsoDate(post.data.publishDate)}>{formatDate(post.data.publishDate)}</time><span>{post.data.readTime}</span></div>
       <h1>{post.data.title}</h1><p>{post.data.description}</p>
-      <div class="byline"><span class="brand-icon">♥</span><div><strong>{site.author}</strong><small>Independent research · Reviewed {formatDate(post.data.updatedDate)}</small></div></div>
+      <div class="byline"><span class="brand-icon">♥</span><div><strong>{site.author}</strong><small>Independent research</small></div></div>
     </header>
     <div class="article-layout">
       <aside><div class="toc"><span>IN THIS ARTICLE</span><a href="#article-content">Full analysis</a><a href="#sources">Sources</a><a href="#related">Related reading</a></div></aside>
