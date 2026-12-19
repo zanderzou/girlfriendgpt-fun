@@ -370,6 +370,31 @@
           "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "character-nickname-relationship-history",
+      "title": "Who Gets to Use a Nickname in a GirlfriendGPT Story?",
+      "readerQuestion": "How do I keep a nickname meaningful when several people know the same character?",
+      "releaseAt": "2027-01-21T16:19:36.000Z",
+      "notBefore": "2027-01-21T16:19:36.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-19",
+      "reviewedSha256": "5bc35c0d9cd045d1a269be4c96f19dc7a7c2c5023987c0e3a93e62f6ebffc87c",
+      "wordCount": 1064,
+      "editorialIntent": "Map a fictional nickname to the people who use it, the moments when it feels welcome and the first time someone asks about it.",
+      "sources": [
+        [
+          "Character Design | docs.ST.app",
+          "https://docs.sillytavern.app/usage/core-concepts/characterdesign/"
+        ],
+        [
+          "Sentence Clarity - Purdue OWL® - Purdue University",
+          "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

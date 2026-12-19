@@ -714,6 +714,60 @@
       ],
       "observations": [],
       "certificateDigest": "457bda06f522b2cc03c4393bca7090800e0c7d915c03dc51a93bb1e8c3fe7f32"
+    },
+    "character-nickname-relationship-history": {
+      "schemaVersion": 1,
+      "domain": "girlfriendgpt.fun",
+      "slug": "character-nickname-relationship-history",
+      "order": 15,
+      "releaseAt": "2027-01-21T16:19:36.000Z",
+      "activationAt": "2027-01-21T16:19:36.000Z",
+      "contentSha256": "5bc35c0d9cd045d1a269be4c96f19dc7a7c2c5023987c0e3a93e62f6ebffc87c",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T15:52:55.816Z",
+      "factsCheckedAt": "2026-12-19T15:52:55.816Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Character Design | docs.ST.app",
+          "url": "https://docs.sillytavern.app/usage/core-concepts/characterdesign/",
+          "checkedAt": "2026-12-19T15:15:24.370Z",
+          "supports": "Including background and example dialogue in a character draft.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/character-nickname-relationship-history.json",
+              "sha256": "038f4b810415642eddf51042ef85db0b1baf3601966afc8811adef7cee11111c"
+            }
+          ]
+        },
+        {
+          "name": "Sentence Clarity - Purdue OWL® - Purdue University",
+          "url": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+          "checkedAt": "2026-12-19T15:14:52.917Z",
+          "supports": "Checking references when several people appear in a sentence.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/character-nickname-relationship-history.json",
+              "sha256": "038f4b810415642eddf51042ef85db0b1baf3601966afc8811adef7cee11111c"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "48a0aa139e75b1572cd023f17a480f1e1df4676d97cb340410c512b753334c2f"
     }
   },
   "activationReceipts": {
