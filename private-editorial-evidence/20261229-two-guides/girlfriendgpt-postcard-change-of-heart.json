@@ -1,0 +1,41 @@
+{
+  "domain": "girlfriendgpt.fun",
+  "slug": "girlfriendgpt-postcard-change-of-heart",
+  "reviewedAt": "2026-12-30T01:01:18.303Z",
+  "releaseAt": "2027-02-04T16:19:36.000Z",
+  "contentSha256": "6b5b904d33981db270c9087dfe349354ac359f27fba0a669aa3393f34a1620c0",
+  "bodyWords": 1052,
+  "sources": [
+    {
+      "name": "Open University, Approaching prose fiction, Setting",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1708&section=2.4",
+      "checkedAt": "2026-12-30T00:30:53.000Z",
+      "supports": "Both geographical location and chronological bounds help define a story."
+    },
+    {
+      "name": "The Moth, Storytelling Tips & Tricks",
+      "url": "https://www.themoth.org/tell-your-story/storytelling-tips-tricks",
+      "checkedAt": "2026-12-29T23:51:05.000Z",
+      "supports": "Reasons for caring about an outcome. Applied as a craft principle to an invented scenario."
+    },
+    {
+      "name": "The Open University, Creating convincing characters",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=20435&printable=1",
+      "checkedAt": "2026-12-30T00:22:53.000Z",
+      "supports": "Dilemmas and contradictions generate plot, even in ordinary situations."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Fictional postcard and reply exercise. Earlier and later intentions remain separate from the recipient’s decision.",
+    "wordCount": 1052
+  },
+  "readerTask": "How can a short postcard make a change of heart believable without a long explanation?",
+  "illustration": {
+    "path": "public/assets/editorial-girlfriendgpt-postcard-change-of-heart.webp",
+    "sha256": "d80dd4856c373c286aacfe9936dad2afceefabb35cf61b3542d749039a758d08",
+    "alt": "The plan to give away the bike becomes a request to hold it until Sunday. Two rings of a bicycle bell link those decisions.",
+    "originalSha256": "c315e7486a228d668ca4a39b658bbad9c32981d0b1130da2465e8f484ff8a23b"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

@@ -395,6 +395,64 @@
           "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
         ]
       ]
+    },
+    {
+      "order": 16,
+      "slug": "girlfriendgpt-thank-you-two-audiences",
+      "title": "Two Ways to Say Thank You in a GirlfriendGPT Scene",
+      "readerQuestion": "How can gratitude sound different in front of a crowd and between two friends without changing the relationship?",
+      "releaseAt": "2027-01-28T16:19:36.000Z",
+      "notBefore": "2027-01-28T16:19:36.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "c79e0cb72156d9b4bf2aa6b3c988ccb4ef09d4903ceaa5bab9376bd6314f413a",
+      "wordCount": 1061,
+      "editorialIntent": "Write a public thank you that gives proper credit and a private one that explains what the help meant. Keep a personal detail in the right conversation.",
+      "sources": [
+        [
+          "The Open University, Creating convincing characters",
+          "https://www.open.edu/openlearn/mod/oucontent/view.php?id=20435&printable=1"
+        ],
+        [
+          "The Open University, Start writing fiction",
+          "https://www.open.edu/openlearn/history-the-arts/creative-writing/start-writing-fiction/content-section-1.3/?printable=1"
+        ],
+        [
+          "Toastmasters, Are You Listening?",
+          "https://toastmasters.org/magazine/magazine-issues/2020/july/are-you-listening"
+        ]
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "girlfriendgpt-postcard-change-of-heart",
+      "title": "Write a GirlfriendGPT Postcard That Changes a Plan",
+      "readerQuestion": "How can a short postcard make a change of heart believable without a long explanation?",
+      "releaseAt": "2027-02-04T16:19:36.000Z",
+      "notBefore": "2027-02-04T16:19:36.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "6b5b904d33981db270c9087dfe349354ac359f27fba0a669aa3393f34a1620c0",
+      "wordCount": 1052,
+      "editorialIntent": "Show a change of heart in a few lines. A postcard from a coastal town lets an old decision, a new detail and a modest request travel together.",
+      "sources": [
+        [
+          "Open University, Approaching prose fiction, Setting",
+          "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1708&section=2.4"
+        ],
+        [
+          "The Moth, Storytelling Tips & Tricks",
+          "https://www.themoth.org/tell-your-story/storytelling-tips-tricks"
+        ],
+        [
+          "The Open University, Creating convincing characters",
+          "https://www.open.edu/openlearn/mod/oucontent/view.php?id=20435&printable=1"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

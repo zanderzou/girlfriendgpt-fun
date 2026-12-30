@@ -1,0 +1,41 @@
+{
+  "domain": "girlfriendgpt.fun",
+  "slug": "girlfriendgpt-thank-you-two-audiences",
+  "reviewedAt": "2026-12-30T01:01:18.216Z",
+  "releaseAt": "2027-01-28T16:19:36.000Z",
+  "contentSha256": "c79e0cb72156d9b4bf2aa6b3c988ccb4ef09d4903ceaa5bab9376bd6314f413a",
+  "bodyWords": 1061,
+  "sources": [
+    {
+      "name": "The Open University, Creating convincing characters",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=20435&printable=1",
+      "checkedAt": "2026-12-30T00:22:53.000Z",
+      "supports": "Dilemmas and contradictions generate plot, even in ordinary situations."
+    },
+    {
+      "name": "The Open University, Start writing fiction",
+      "url": "https://www.open.edu/openlearn/history-the-arts/creative-writing/start-writing-fiction/content-section-1.3/?printable=1",
+      "checkedAt": "2026-12-30T00:22:53.000Z",
+      "supports": "Connections between character, setting and genre."
+    },
+    {
+      "name": "Toastmasters, Are You Listening?",
+      "url": "https://toastmasters.org/magazine/magazine-issues/2020/july/are-you-listening",
+      "checkedAt": "2026-12-29T23:51:05.000Z",
+      "supports": "Active listening as a way to attend to the speaker."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Invented gallery opening. The example distinguishes shared credit from private significance rather than general levels of formality.",
+    "wordCount": 1061
+  },
+  "readerTask": "How can gratitude sound different in front of a crowd and between two friends without changing the relationship?",
+  "illustration": {
+    "path": "public/assets/editorial-girlfriendgpt-thank-you-two-audiences.webp",
+    "sha256": "2c3b6f7b4e17d95084cef3fdfe71778b965ba2fa67c1dac246fba43d162a5f01",
+    "alt": "A public thank you can credit Nina for hanging the frames. A private one explains how waiting helped Em choose the portrait.",
+    "originalSha256": "aa12dfbdf580556e48fc4278d467e97ca3846631d0efd99b8b1a19cbbd0d0898"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

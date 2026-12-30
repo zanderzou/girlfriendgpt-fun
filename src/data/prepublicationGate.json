@@ -768,6 +768,140 @@
       ],
       "observations": [],
       "certificateDigest": "48a0aa139e75b1572cd023f17a480f1e1df4676d97cb340410c512b753334c2f"
+    },
+    "girlfriendgpt-thank-you-two-audiences": {
+      "schemaVersion": 1,
+      "domain": "girlfriendgpt.fun",
+      "slug": "girlfriendgpt-thank-you-two-audiences",
+      "order": 16,
+      "releaseAt": "2027-01-28T16:19:36.000Z",
+      "activationAt": "2027-01-28T16:19:36.000Z",
+      "contentSha256": "c79e0cb72156d9b4bf2aa6b3c988ccb4ef09d4903ceaa5bab9376bd6314f413a",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T01:01:18.216Z",
+      "factsCheckedAt": "2026-12-30T01:01:18.216Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "The Open University, Creating convincing characters",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=20435&printable=1",
+          "checkedAt": "2026-12-30T00:22:53.000Z",
+          "supports": "Dilemmas and contradictions generate plot, even in ordinary situations.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/girlfriendgpt-thank-you-two-audiences.json",
+              "sha256": "82c77d665a254204276ebb93cead193125d59deab631c1125093463966ec2d84"
+            }
+          ]
+        },
+        {
+          "name": "The Open University, Start writing fiction",
+          "url": "https://www.open.edu/openlearn/history-the-arts/creative-writing/start-writing-fiction/content-section-1.3/?printable=1",
+          "checkedAt": "2026-12-30T00:22:53.000Z",
+          "supports": "Connections between character, setting and genre.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/girlfriendgpt-thank-you-two-audiences.json",
+              "sha256": "82c77d665a254204276ebb93cead193125d59deab631c1125093463966ec2d84"
+            }
+          ]
+        },
+        {
+          "name": "Toastmasters, Are You Listening?",
+          "url": "https://toastmasters.org/magazine/magazine-issues/2020/july/are-you-listening",
+          "checkedAt": "2026-12-29T23:51:05.000Z",
+          "supports": "Active listening as a way to attend to the speaker.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/girlfriendgpt-thank-you-two-audiences.json",
+              "sha256": "82c77d665a254204276ebb93cead193125d59deab631c1125093463966ec2d84"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "b0d89e07fe4e56fcfa6d15fad9f7a682193d30760581551a2868b8b09d194fb6"
+    },
+    "girlfriendgpt-postcard-change-of-heart": {
+      "schemaVersion": 1,
+      "domain": "girlfriendgpt.fun",
+      "slug": "girlfriendgpt-postcard-change-of-heart",
+      "order": 17,
+      "releaseAt": "2027-02-04T16:19:36.000Z",
+      "activationAt": "2027-02-04T16:19:36.000Z",
+      "contentSha256": "6b5b904d33981db270c9087dfe349354ac359f27fba0a669aa3393f34a1620c0",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T01:01:18.303Z",
+      "factsCheckedAt": "2026-12-30T01:01:18.303Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Open University, Approaching prose fiction, Setting",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1708&section=2.4",
+          "checkedAt": "2026-12-30T00:30:53.000Z",
+          "supports": "Both geographical location and chronological bounds help define a story.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/girlfriendgpt-postcard-change-of-heart.json",
+              "sha256": "95574fc3783d3de4332ac587860a4c61da09de7539e2eddcbc880d1e6b633074"
+            }
+          ]
+        },
+        {
+          "name": "The Moth, Storytelling Tips & Tricks",
+          "url": "https://www.themoth.org/tell-your-story/storytelling-tips-tricks",
+          "checkedAt": "2026-12-29T23:51:05.000Z",
+          "supports": "Reasons for caring about an outcome. Applied as a craft principle to an invented scenario.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/girlfriendgpt-postcard-change-of-heart.json",
+              "sha256": "95574fc3783d3de4332ac587860a4c61da09de7539e2eddcbc880d1e6b633074"
+            }
+          ]
+        },
+        {
+          "name": "The Open University, Creating convincing characters",
+          "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=20435&printable=1",
+          "checkedAt": "2026-12-30T00:22:53.000Z",
+          "supports": "Dilemmas and contradictions generate plot, even in ordinary situations.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/girlfriendgpt-postcard-change-of-heart.json",
+              "sha256": "95574fc3783d3de4332ac587860a4c61da09de7539e2eddcbc880d1e6b633074"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "09bd664ddafb13e6ecd8034c841c3000153d93a8039f2d007b8d596a01cc129a"
     }
   },
   "activationReceipts": {
