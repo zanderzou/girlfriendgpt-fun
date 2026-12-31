@@ -48,6 +48,14 @@ function sanitizeJsonLd(markup) {
 function sanitizeHtml(markup, totals) {
   let result = markup.replace(/<a\b[^>]*>/gi, tag => {
     const match = tag.match(/\s+href\s*=\s*(["'])(.*?)\1/i);
+    // Keep the referring origin on approved LustSeed links only.
+    if (match && allowed.has(decode(match[2])) && /^https:\/\/lustseed\.com\//i.test(match[2])) {
+      return tag.replace(/(\srel\s*=\s*)(["'])(.*?)\2/i, (attr, prefix, quote, rel) => {
+        const tokens = rel.split(/\s+/);
+        if (!tokens.some(token => token.toLowerCase() === 'noreferrer')) return attr;
+        return prefix + quote + tokens.filter(token => token.toLowerCase() !== 'noreferrer').join(' ') + quote;
+      });
+    }
     if (!match || keep(match[2])) return tag;
     totals.removed++;
     return tag.replace(match[0], '');
