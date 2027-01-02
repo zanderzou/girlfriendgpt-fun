@@ -52,8 +52,11 @@ function sanitizeHtml(markup, totals) {
     if (match && allowed.has(decode(match[2])) && /^https:\/\/lustseed\.com\//i.test(match[2])) {
       return tag.replace(/(\srel\s*=\s*)(["'])(.*?)\2/i, (attr, prefix, quote, rel) => {
         const tokens = rel.split(/\s+/);
-        if (!tokens.some(token => token.toLowerCase() === 'noreferrer')) return attr;
-        return prefix + quote + tokens.filter(token => token.toLowerCase() !== 'noreferrer').join(' ') + quote;
+        const kept = tokens.filter(token => token.toLowerCase() !== 'noreferrer');
+        for (const name of ['sponsored', 'nofollow']) {
+          if (!kept.some(t => t.toLowerCase() === name)) kept.push(name);
+        }
+        return prefix + quote + kept.join(' ') + quote;
       });
     }
     if (!match || keep(match[2])) return tag;
